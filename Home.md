@@ -11,6 +11,6 @@ nagios-pre-install-v2.0-product.sh[线上使用]
 
 3. 运行命令:  
 格式:  
-`NAGIOS_APPKEY=your-nagios-appkey sh -c "$(curl -L https://raw.githubusercontent.com/houqian/onealert-agent-script/master/your-runtime-script)"`
+`NAGIOS_APPKEY=your-nagios-appkey sh -c "$(curl -L https://raw.githubusercontent.com/houqian/onealert-agent-script/master/your-runtime-script)"`  
 for example:  
 `NAGIOS_APPKEY=d7f29018-7095-02a5-79b6-86b1efea7607 sh -c "$(curl -L https://raw.githubusercontent.com/houqian/onealert-agent-script/master/nagios-pre-install-v2.0-localhost.sh)"`
