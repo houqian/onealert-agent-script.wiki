@@ -2,9 +2,9 @@ Welcome to the onealert-agent-script wiki!
 # Nagios篇
 ## 现在提供了三个环境的使用脚本.
 1. 运行脚本:
-_nagios-pre-install-v2.0-localhost.sh[本机本人用]_
-_nagios-pre-install-v2.0-test.sh[内部测试用]_
-_nagios-pre-install-v2.0-product.sh[线上使用]_
+`nagios-pre-install-v2.0-localhost.sh[本机本人用]`
+`nagios-pre-install-v2.0-test.sh[内部测试用]`
+`nagios-pre-install-v2.0-product.sh[线上使用]`
 
 2. 前置环境
  对应使用环境的alert一定要首先跑通.
